@@ -41,7 +41,7 @@ export default function Labs() {
         </li>
         <li>
           <Link
-            href="https://github.com/atulty/CS5610/tree/a5/kambaz-next-js_A5_Atul"
+            href="https://github.com/atulty/a6_frontend_repo"
             id="wd-github-link"
           >
             Github repo{" "}

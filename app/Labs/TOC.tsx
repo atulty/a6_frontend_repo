@@ -68,7 +68,7 @@ export default function TOC() {
       </NavItem>
       <NavItem>
         <NavLink
-          href="https://github.com/atulty/a6_frontend"
+          href="https://github.com/atulty/a6_frontend_repo"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -86,7 +86,7 @@ export default function TOC() {
       </NavItem>
       <NavItem>
         <NavLink
-          href="https://kambaz-node-server-app-zy2i.onrender.com/"
+          href="https://kambaz-node-server-app-a6-15re.onrender.com"
           target="_blank"
           rel="noopener noreferrer"
         >
